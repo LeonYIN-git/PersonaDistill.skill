@@ -4,6 +4,7 @@ Version: 1.0.0
 Author: LeonYIN-git
 Project: PersonaDistill.skill
 License: MIT
+Release Date:2026.12.15
 
 ---
 
