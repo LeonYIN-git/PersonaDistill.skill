@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "budget": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "interlocutor": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "persona_id": {
+      "pattern": "^[a-z][a-z0-9-]{0,54}$",
+      "type": "string"
+    },
+    "platform": {
+      "enum": [
+        "generic",
+        "gpt",
+        "deepseek",
+        "claude",
+        "codex"
+      ]
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "core": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "end": {
+                "format": "date-time",
+                "type": "string"
+              },
+              "start": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "end": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "exclude": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "end": {
+                "format": "date-time",
+                "type": "string"
+              },
+              "start": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "start": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "exclude",
+        "core"
+      ],
+      "type": "object"
+    },
+    "target": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "top_k": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "persona_id",
+    "target",
+    "platform",
+    "scope",
+    "top_k",
+    "budget",
+    "interlocutor"
+  ],
+  "title": "PersonaSpec 1.0 / runtime",
+  "type": "object"
+}

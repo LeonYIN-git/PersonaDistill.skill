@@ -1,0 +1,27 @@
+[
+  {
+    "actor": "林老师",
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2024-12-04T07:02:00Z",
+      "start": "2024-12-04T07:02:00Z"
+    },
+    "record_id": "s1",
+    "refs": [
+      "a5"
+    ],
+    "relation": "老师",
+    "statement": "提到林老师的升学建议。",
+    "timestamp": "2024-12-04T07:02:00Z",
+    "topics": [
+      "老师"
+    ]
+  }
+]

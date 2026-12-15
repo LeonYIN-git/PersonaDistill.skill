@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersonaSpec 1.0 / ground-truth",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "case_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "answer": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "answer_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "as_of": {
+        "type": "string",
+        "format": "date-time"
+      }
+    },
+    "required": [
+      "case_id",
+      "query",
+      "answer",
+      "answer_id",
+      "as_of"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 1
+}

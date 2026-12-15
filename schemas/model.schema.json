@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "behavior": {
+      "$ref": "https://personadistill.invalid/spec/1.0/behavior.schema.json"
+    },
+    "belief_timeline": {
+      "$ref": "https://personadistill.invalid/spec/1.0/belief-timeline.schema.json"
+    },
+    "beliefs": {
+      "$ref": "https://personadistill.invalid/spec/1.0/beliefs.schema.json"
+    },
+    "decision_patterns": {
+      "$ref": "https://personadistill.invalid/spec/1.0/decision-patterns.schema.json"
+    },
+    "influence_network": {
+      "$ref": "https://personadistill.invalid/spec/1.0/influence-network.schema.json"
+    },
+    "linguistic": {
+      "$ref": "https://personadistill.invalid/spec/1.0/linguistic.schema.json"
+    },
+    "persona": {
+      "$ref": "https://personadistill.invalid/spec/1.0/persona.schema.json"
+    },
+    "preferences": {
+      "$ref": "https://personadistill.invalid/spec/1.0/preferences.schema.json"
+    },
+    "relationships": {
+      "$ref": "https://personadistill.invalid/spec/1.0/relationships.schema.json"
+    },
+    "social_network": {
+      "$ref": "https://personadistill.invalid/spec/1.0/social-network.schema.json"
+    }
+  },
+  "required": [
+    "persona",
+    "linguistic",
+    "beliefs",
+    "preferences",
+    "decision_patterns",
+    "influence_network",
+    "belief_timeline",
+    "behavior",
+    "relationships",
+    "social_network"
+  ],
+  "title": "PersonaSpec 1.0 / model",
+  "type": "object"
+}

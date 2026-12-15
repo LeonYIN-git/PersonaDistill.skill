@@ -4,665 +4,110 @@
 
 **有些人无法留在身边，但记忆可以。**
 
-将一个人的历史聊天记录、语言习惯、共同经历、个人观点与行为特征，转化为一个结构化、可检索、可迭代、跨模型运行的 AI Persona Skill。
+也许你记得，TA 很少回一句完整的“我马上就到”。消息总是分两次来。先是“到了”，过几秒又补一句“你人呢”。
 
-不止模仿 TA 的口头禅。
+也许你更想记住的，是同一个问题，隔了一年再问，TA 已经有了另一个答案。
 
-还原 TA 曾经的表达方式、聊天节奏、话题偏好、历史观点，以及那些藏在日常对话里的细节。
+PersonaDistill.skill 从经授权的历史对话中整理一个人说话的节奏、和你相处的方式、共同经历，以及那些随时间改变的想法。生成的人物 Skill 可以独立检索，也可以在有新证据时修正。
 
-**Distill the patterns. Preserve the memories.**
+**Distill the patterns. Preserve the memories.**  
+*Beyond linguistic imitation.*
 
-**Beyond linguistic imitation.**
+[快速开始](docs/getting-started.md) · [微信资料准备](docs/data-preparation.md) · [人物对话](docs/runtime-guide.md) · [评测结果](docs/benchmark-results.md) · [English](README_EN.md)
 
-![License](https://img.shields.io/badge/License-MIT-blue)
-![Language](https://img.shields.io/badge/Language-中文%20%7C%20English-blue)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![Framework](https://img.shields.io/badge/Framework-Agent%20Skill-purple)
+V1.1.0 · LeonYIN-git · MIT · Python 3.10+
 
----
-
-[项目介绍](#项目介绍) · [快速开始](#快速开始) · [微信聊天记录提取](#微信聊天记录提取) · [蒸馏原理](#蒸馏原理) · [认知建模](#认知建模) · [项目结构](#项目结构) · [效果示例](#效果示例) · [项目路线图](#项目路线图)
-
-## 项目介绍
-
-PersonaDistill.skill 是一个开源的、基于历史证据的通用 AI 人物蒸馏框架。
-
-通过提供经过授权的历史聊天记录和人物资料，使用大语言模型进行深度分析，生成可独立调用、持续迭代的人物 Skill。
-
-TA 可以是：
-
-- 曾经喜欢过的人
-- 很久没有联系的朋友
-- 陪伴自己成长的人
-- 过去某个时期的自己
-- 一个虚构的人物
-
-我们希望保存的不仅是文字本身，还有文字背后的表达习惯、互动方式、历史观点与共同记忆。
-
-传统的人物模拟往往关注一个人如何说话，而 PersonaDistill.skill 尝试进一步研究一个人在历史记录中如何表达观点、如何权衡选择，以及如何与不同的人相处。
-
-它不试图复制一个人的意识，而是基于可观察的历史证据，构建具有明确时间边界的人物模拟。
-
-## 核心设计
-
-| Module | Description |
-| :--- | :--- |
-| Persona Modeling | 人物特征与可观察行为模式 |
-| Linguistic Modeling | 语言习惯、口头禅、断句及表达节奏 |
-| Cognitive Modeling | 历史观点、个人偏好与决策方式 |
-| Belief Timeline | 不同历史时期的观点变化 |
-| Influence Modeling | 家庭、朋友及外部因素的已知影响 |
-| Relationship Memory | 共同经历及历史互动 |
-| Social Network | 人物关系与共同好友 |
-| Temporal Anchoring | 还原特定历史时期的交流风格 |
-| Contextual Retrieval | 按话题、人物和时间检索历史证据 |
-| Style Controller | 根据语境调整回复长度与语言节奏 |
-| Cross-Model Adapters | 针对不同大语言模型进行上下文适配 |
-| Session Memory | 管理连续对话中的短期上下文 |
-| Ground Truth Evaluation | 使用真实历史回复进行对照测试 |
-| Continuous Refinement | 通过反馈及回归测试不断优化 |
-
-以上为项目的核心架构设计，具体功能实现进度请参考 Roadmap。
-
-## 快速开始
-
-### Step 1 — 获取蒸馏 Prompt
-
-下载本项目中的 `PROMPT.md`。
-
-该文件用于指导大语言模型完成数据分析、人物建模、历史记忆提取及 Skill 生成。
-
-### Step 2 — 准备原始材料
-
-支持作为分析素材的资料包括：
-
-- 微信、QQ 等历史聊天记录
-- 经过授权的社交媒体内容
-- 人物背景介绍
-- 共同经历与时间线
-- 用户提供的补充描述
-
-建议使用 TXT、JSON、JSONL 或 Markdown 格式整理聊天记录。
-
-微信聊天记录可以使用下文介绍的 TraceMemo 开源项目进行导出。
-
-### Step 3 — 开始蒸馏
-
-将 `PROMPT.md` 与相关资料交给支持文件分析及文件生成的大语言模型。
-
-指定以下内容：
-
-- 目标人物及说话者身份
-- 原始资料的时间范围
-- 希望保留的核心历史阶段
-- 需要排除的时间段及内容
-- 输出语言
-- 目标运行平台
-- 隐私及数据处理要求
-
-模型应区分原始证据、用户补充、合理推断与未知信息，并生成结构化人物 Skill。
-
-不能仅通过少量口头禅或人物标签推断目标人物的完整性格。
-
-### Step 4 — 加载人物 Skill
-
-根据所使用的平台，将生成的 Skill 导入支持相应能力的 AI 客户端。
-
-| Platform | Deployment |
-| :--- | :--- |
-| ChatGPT | Project / 文件上下文 |
-| Codex | Agent Skill |
-| Claude Code | Agent Skill |
-| DeepSeek | Prompt + 外部记忆 |
-| OpenClaw | Agent Skill + 消息渠道 |
-| Custom LLM API | 自定义上下文装配与检索 |
-
-不同平台的文件读取能力、上下文长度、工具权限和检索机制有所不同，实际运行效果可能存在差异。
-
-### Step 5 — 测试与纠正
-
-使用独立保留的历史对话进行测试。
-
-对比模拟回复与真实历史回复，检查：
-
-- 语言风格是否自然
-- 历史观点是否准确
-- 人物关系是否混淆
-- 共同经历是否存在虚构
-- 回复是否符合指定历史阶段
-- 不同模型之间的表现是否一致
-
-将纠正记录保存到 `corrections.md`，并在后续版本中重新进行回归测试。
-
-## 微信聊天记录提取
-
-> 如果你们曾经说过的话还留在微信里，就不必从零开始整理记忆。
-
-对于微信聊天记录的提取与整理，推荐使用第三方开源项目 **TraceMemo（迹忆）**。
-
-### TraceMemo
-
-TraceMemo 是一个本地优先的微信数据管理与 AI 分析工作台，提供聊天档案浏览、历史消息搜索及聊天记录导出等功能。
-
-**GitHub Repository**
-
-https://github.com/Wxw-Gu/TraceMemo
-
-**Download**
-
-https://github.com/Wxw-Gu/TraceMemo/releases
-
-### 导出步骤
-
-1. 下载并安装与本机操作系统兼容的 TraceMemo 版本。
-2. 根据官方文档连接有权访问的本机微信聊天数据。
-3. 选择目标联系人及需要分析的时间范围。
-4. 优先选择 JSON 格式导出。
-5. 检查导出文件的发送者、时间戳及消息内容。
-6. 对私人信息进行必要的脱敏。
-7. 将经过授权的资料与 PersonaDistill Prompt 一同提供给 AI。
-
-### 推荐数据格式
-
-| Format | Usage |
-| :--- | :--- |
-| JSON | 结构化分析与人物蒸馏，优先推荐 |
-| JSONL | 语料检索、评测及模型训练 |
-| Markdown | 人工阅读与上下文分析 |
-| TXT | 通用聊天记录输入 |
-| CSV | 消息统计及语言习惯分析 |
-
-具体导出格式及系统兼容性以 TraceMemo 官方文档为准。
-
-### 原始语料准备
-
-建议尽可能保留：
-
-- 消息发送者
-- 原始时间戳
-- 完整对话上下文
-- 连续消息的断句方式
-- 中英文混合表达
-- 表情及语气词
-- 具有代表性的历史事件
-- 不同时间阶段的观点变化
-
-不建议直接删除所有简短消息，因为这些消息也可能包含重要的语言节奏与互动特征。
-
-应通过上下文分析进行筛选和降权，而不是仅根据字数删除语料。
-
-> [!NOTE]
-> TraceMemo 是独立的第三方开源项目，并非 PersonaDistill.skill 的内置组件。自动导入及格式转换功能属于后续开发计划。
-
-> [!WARNING]
-> 请勿提取无权访问的数据，也不要将原始聊天记录、数据库密钥或包含个人隐私的文件上传至公开 GitHub 仓库。
-
-## 蒸馏原理
-
-传统的人物模拟通常依赖一段 System Prompt。
-
-PersonaDistill.skill 将人物建模拆分为七个相互独立又相互关联的层次。
-
-```text
-WeChat / Other Authorized Sources
-                 │
-                 ▼
-       TraceMemo / Data Export
-                 │
-                 ▼
-        Raw Conversation Data
-                 │
-                 ▼
-     Cleaning & Timeline Analysis
-                 │
-                 ▼
-         Persona Distillation
-                 │
-                 ├── 01. Persona Layer
-                 ├── 02. Linguistic Layer
-                 ├── 03. Cognitive Layer
-                 ├── 04. Relationship Layer
-                 ├── 05. Memory Layer
-                 ├── 06. Retrieval & Runtime Layer
-                 └── 07. Evaluation Layer
-                 │
-                 ▼
-       Structured Persona Skill
-                 │
-                 ▼
-       Cross-Model LLM / Agent
-```
-
-### 01 — Persona Layer
-
-建立人物画像、可观察的行为倾向、互动特点和模拟边界。
-
-### 02 — Linguistic Layer
-
-分析词汇、口头禅、断句方式、回复长度、语言混用及不同场景下的表达习惯。
-
-不机械重复高频词语，不强制所有回复具有相同的长度和结构。
-
-### 03 — Cognitive Layer
-
-提取历史记录中明确表达过的观点、兴趣、职业偏好和决策方式。
-
-通过独立的观点时间线，记录一个人在不同阶段的态度变化。
-
-对于互相矛盾的观点，保留原始证据及时间信息，而不是强行合并成一个固定的人格标签。
-
-### 04 — Relationship Layer
-
-建立共同经历、人物关系及社交网络。
-
-记录有证据支持的家庭、朋友及外部环境对历史选择的影响。
-
-不虚构第三方身份、私人关系或未表达过的动机。
-
-### 05 — Memory Layer
-
-将历史记忆和当前模拟会话分开管理。
-
-支持指定历史阶段、时间截断、共同经历检索及短期上下文管理。
-
-模拟过程中生成的内容不能自动成为真实历史记忆。
-
-### 06 — Retrieval & Runtime Layer
-
-根据当前话题、人物实体、时间范围及历史证据动态检索相关资料。
-
-通过跨模型适配器和语言风格控制器，为不同模型提供尽可能一致的上下文。
-
-### 07 — Evaluation Layer
-
-建立独立的历史回复测试集和跨模型回归测试机制。
-
-通过真实历史回复、用户反馈及数据一致性检查，持续评估模拟效果。
-
-> [!NOTE]
-> 本项目中的“蒸馏”指人物行为、历史观点与语言模式的提取及结构化建模，而非传统意义上的模型权重蒸馏或 Fine-tuning。
-
-## 认知建模
-
-### Cognitive Modeling — Beyond Linguistic Imitation
-
-一个人不只是由口头禅和语言习惯构成。
-
-PersonaDistill.skill 尝试通过历史记录回答以下问题：
-
-- TA 曾经明确表达过哪些观点？
-- TA 对不同事物有哪些偏好？
-- TA 在面对选择时考虑过哪些因素？
-- TA 的观点是否随时间发生变化？
-- TA 如何回应新的信息？
-- 哪些观点有直接历史证据，哪些仍然未知？
-
-### Cognitive Modeling Modules
-
-| File | Description |
-| :--- | :--- |
-| `beliefs.json` | 历史上明确表达过的观点 |
-| `preferences.json` | 兴趣、专业、职业及其他偏好 |
-| `decision_patterns.md` | 可观察的决策方式与权衡逻辑 |
-| `influence_network.json` | 家庭、朋友及外部环境的已知影响 |
-| `belief_timeline.json` | 不同时间的观点变化 |
-| `ground_truth_tests.jsonl` | 真实历史回复与模拟回复的对照测试 |
-| `retrieval.py` | 按话题、时间及证据相关性检索上述资料 |
-
-### Evidence-Based Modeling
-
-每一项历史观点应尽可能包含：
-
-- 观点所属话题
-- 观点内容
-- 表达时间
-- 原始证据引用
-- 来源类型
-- 适用历史阶段
-- 是否存在矛盾或变化
-- 证据可信程度
-
-例如：
-
-```json
-{
-  "topic": "university_major",
-  "belief": "正在考虑建筑与城市规划专业",
-  "timestamp": "2026-08-20",
-  "source_type": "direct_statement",
-  "source_id": "example-message-001",
-  "confidence": "high",
-  "historical_context": "university_application",
-  "status": "historical_preference"
-}
-```
-
-以上为虚构数据结构示例。
-
-来源不同的资料不能被视为具有相同的事实可信度。
-
-模型不能将推测、用户纠正或自行生成的内容伪装成目标人物的真实历史原话。
-
-## 运行时架构
-
-### Runtime Architecture
-
-```text
-User Message
-     │
-     ▼
-Context & Intent Analysis
-     │
-     ▼
-Evidence Retrieval
-     ├── Historical Beliefs
-     ├── Preferences
-     ├── Decision Patterns
-     ├── Belief Timeline
-     ├── Relationship Memory
-     └── Conversation Examples
-     │
-     ▼
-Evidence & Timeline Validation
-     │
-     ▼
-Session Context Assembly
-     │
-     ▼
-Cross-Model Adapter
-     │
-     ▼
-Style Control
-     │
-     ▼
-LLM Inference
-     │
-     ▼
-Persona Response
-```
-
-运行时优先确定历史事实及相关观点，再根据语境选择语言表达方式。
-
-当历史资料不足时，应保留不确定性，而不是根据人物标签随意创造新的个人观点。
-
-不同模型共享同一套人物资料，但可以使用不同的上下文装配策略。
-
-## 项目结构
-
-### GitHub Repository
-
-```text
-PersonaDistill.skill/
-├── README.md
-├── README_CN.md
-├── LICENSE
-├── .gitignore
-├── PROMPT.md
-├── CHANGELOG.md
-│
-├── templates/
-│   └── persona-skill/
-│
-├── schemas/
-│   ├── persona.schema.json
-│   ├── beliefs.schema.json
-│   ├── preferences.schema.json
-│   ├── timeline.schema.json
-│   └── examples.schema.json
-│
-├── adapters/
-│   ├── gpt.txt
-│   ├── deepseek.txt
-│   ├── codex.txt
-│   └── claude.txt
-│
-├── scripts/
-│   ├── import_tracememo.py
-│   ├── preprocess.py
-│   ├── retrieval.py
-│   ├── style_controller.py
-│   ├── validate.py
-│   └── evaluate.py
-│
-├── examples/
-│   └── fictional-persona/
-│
-├── tests/
-│   ├── test_retrieval.py
-│   └── test_schema.py
-│
-└── docs/
-    ├── architecture.md
-    ├── data-preparation.md
-    ├── distillation-guide.md
-    ├── deployment.md
-    ├── evaluation.md
-    └── privacy.md
-```
-
-以上为项目目标结构，具体实现进度以仓库实际文件和 Roadmap 为准。
-
-### Generated Persona Skill
-
-每一次人物蒸馏将生成独立的人物 Skill 目录。
-
-```text
-persona-skill/
-├── SKILL.md
-├── README.md
-├── config.json
-├── meta.json
-├── system_prompt.txt
-│
-├── persona.md
-├── language_patterns.json
-├── interaction_patterns.md
-├── emotional_patterns.md
-│
-├── beliefs.json
-├── preferences.json
-├── decision_patterns.md
-├── influence_network.json
-├── belief_timeline.json
-│
-├── relationship_memory.md
-├── social_network.json
-├── session_memory.json
-├── corrections.md
-│
-├── examples.jsonl
-├── examples_extended.jsonl
-├── examples_index.json
-│
-├── adapters/
-│   ├── gpt.txt
-│   ├── deepseek.txt
-│   ├── codex.txt
-│   └── claude.txt
-│
-├── retrieval.py
-├── style_controller.py
-│
-├── benchmark.jsonl
-├── ground_truth_tests.jsonl
-├── evaluation.md
-└── data_selection_report.md
-```
-
-### File Reference
-
-| File | Description |
-| :--- | :--- |
-| `SKILL.md` | Agent Skill 入口及运行规则 |
-| `README.md` | 人物 Skill 使用说明 |
-| `config.json` | 统一运行参数、路径和时间边界 |
-| `meta.json` | 版本及来源元数据 |
-| `system_prompt.txt` | 通用运行提示词 |
-| `persona.md` | 人物行为画像 |
-| `language_patterns.json` | 条件化语言规则 |
-| `interaction_patterns.md` | 场景互动模式 |
-| `emotional_patterns.md` | 可观察的情绪表达方式 |
-| `beliefs.json` | 历史观点数据库 |
-| `preferences.json` | 个人偏好数据库 |
-| `decision_patterns.md` | 决策行为建模 |
-| `influence_network.json` | 已知外部影响网络 |
-| `belief_timeline.json` | 观点变化时间线 |
-| `relationship_memory.md` | 共同经历及关系记忆 |
-| `social_network.json` | 社交实体及关系网络 |
-| `session_memory.json` | 短期会话状态 |
-| `corrections.md` | 用户纠正与冲突处理记录 |
-| `examples.jsonl` | 核心历史对话参考 |
-| `examples_extended.jsonl` | 扩展历史对话参考 |
-| `examples_index.json` | 语料索引及分层统计 |
-| `adapters/` | 不同模型的运行适配规则 |
-| `retrieval.py` | 多维度历史证据检索 |
-| `style_controller.py` | 回复节奏及表达形式控制 |
-| `benchmark.jsonl` | 通用场景回归测试 |
-| `ground_truth_tests.jsonl` | 独立真实历史回复测试 |
-| `evaluation.md` | 评测结果及已知局限 |
-| `data_selection_report.md` | 数据筛选、来源及统计报告 |
-
-每个人物 Skill 都应拥有独立的资料、时间范围、版本信息和行为规则。
-
-## 效果示例
-
-以下为虚构示例，仅用于展示项目设计目标。
-
-### User
+## 从一句话开始
 
 > 你以后还是想学建筑吗
 
-### 普通 AI
+这是[原项目](https://github.com/LeonYIN-git/PersonaDistill.skill)里用来解释认知建模的问题。我们用虚构人物小屿的档案实际检索了三次，只改变截止日期。下面列出每次排在最前的观点所引用的[聊天原句](examples/fictional-persona/source/chat.jsonl)。
 
-> 我对建筑设计依然很感兴趣，不过也会考虑其他专业的发展机会。
+| 检索截止日期（UTC） | 当时能查到的原话 |
+| --- | --- |
+| 2023 年 12 月 1 日 | 嗯，我只想读建筑，喜欢做模型呀。 |
+| 2024 年 5 月 1 日 | 有点犹豫，建筑模型好玩，熬夜就算了吧。 |
+| 2025 年 1 月 1 日 | 林老师劝我读建筑，可我更想学城市生态。 |
 
-### 仅语言风格模拟
+第一句话里的坚定，第二句里的犹豫，第三句里老师的建议和小屿自己的倾向，都值得留下来。记录到这里，仍然不能断言小屿最终读了什么专业。
 
-> 是吧  
-> 我还是挺喜欢建筑的
+## 快速开始
 
-### PersonaDistill.skill — Cognitive Modeling
+### 交给能操作本地文件的 AI 助手
 
-> 其实也没那么坚定了  
-> 建筑我还是喜欢的  
-> 但之前去实习感觉和我想象的不太一样  
-> 现在也在考虑城市规划吧
+1. 打开完整项目中的 [PROMPT.md](PROMPT.md)，让助手开始人物蒸馏。可以创建过去某个时期的自己、熟悉的人或虚构人物，也可以检查已有 Skill。
+2. 提供已获授权的聊天资料。微信记录可用 [TraceMemo（迹忆）](https://github.com/Wxw-Gu/TraceMemo) 导出 JSON 或 CSV。先核对发送者和时间。保留短句、换行、表情、原称呼和连续消息。
+3. 确认想保留谁、哪段时间、和谁聊天、在哪个平台使用。默认快速模式（Quick）只问缺失信息。引导模式（Guided）可以逐步看选材、证据和效果。高级模式（Advanced）可直接改 YAML 和建模记录。
+4. 打开生成包里的 [SKILL.md 示例](examples/fictional-persona/generated-skill/SKILL.md) 看人物如何接话。想知道依据时，可以追问“这件事是从哪句话看出来的”。更正事实时请附上原始记录。
 
-真正重要的不只是语言形式，而是表达方式、语境、历史观点以及个人经历之间的一致性。
+### 先试试虚构样例
 
-上述回复仅在相应观点与经历具有历史资料支持时，才应作为人物模拟输出。
+在解压后的工程根目录激活 Python 3.10+ 虚拟环境。安装依赖后即可离线运行。下面两次查询分别查当时的观点和接话方式，不调用模型。
 
-## Cross-Model Compatibility
-
-PersonaDistill.skill 采用统一的人物知识库和独立的模型适配器。
-
-```text
-Shared Persona Knowledge
-          │
-          ├── GPT Adapter
-          ├── DeepSeek Adapter
-          ├── Codex Adapter
-          └── Claude Adapter
+```bash
+python -m pip install ".[dev]"
+personadistill retrieve --skill examples/fictional-persona/generated-skill --query "你以后还是想学建筑吗" --as-of 2024-05-01T00:00:00Z
+personadistill retrieve --skill examples/fictional-persona/generated-skill --query "一起去看鸟？" --style
 ```
 
-模型适配器负责调整：
+### 用自己的资料
 
-- 上下文装配方式
-- 文件读取顺序
-- 历史样本加载策略
-- 指令组织方式
-- 回复长度控制
-- 风格稳定性
+在独立的私有文件夹运行 personadistill init，再按[普通用户指南](docs/getting-started.md)填写配置。默认保留称呼和前后对话。填写 interlocutor 可优先参考 TA 跟你的互动。若要把标识符换成代号，可以将 anonymize 设为 true。
 
-同一个 Skill 在不同模型上的输出并不必然相同。
+建模助手只读参考集，按[中文建模协议](references/persona-modeling.md)整理证据。省略 --model 时，依然可以检索原始消息、查看统计，缺少依据的语义模块会留空。模拟对话需要能够生成文本的模型。
 
-项目将通过统一检索机制和独立测试集，尽可能降低跨模型表现差异。
+## 中文聊天怎么处理
 
-## Evaluation · 人物模拟评测
+- **保留短句。** “嗯”“嗯？”和“嗯嗯”都保留。查语气时可以看这些样本。日常问候不会因为一个常见字就带出一段往事。
+- **把一句话放回前后文。** 参考同一段对话中的邀请、回应和后续补充。明确引用的原消息会一起核对。口语追问“后来呢”可以沿用当前会话上一轮的问题。
+- **看 TA 在什么场合这样说。** 统计句尾语气词、常见笑声、表情标记、重复片段、连发与中英混用。反话、玩笑、方言和亲疏程度需要结合场景判断。
+- **保留时间变化。** 查历史时先过滤日期，再对照原文、转述和不同立场。模拟里的新经历不会自动进入历史档案。
 
-PersonaDistill.skill 不将语言相似度作为唯一评价指标。
+## 认知建模与跨模型使用
 
-| Metric | Description |
-| :--- | :--- |
-| Linguistic Fidelity | 语言及断句风格 |
-| Belief Accuracy | 历史观点准确性 |
-| Preference Consistency | 个人偏好一致性 |
-| Behavioral Fidelity | 可观察的行为相似性 |
-| Memory Accuracy | 共同经历记忆准确性 |
-| Temporal Consistency | 历史时间边界一致性 |
-| Contextual Coherence | 多轮对话连贯性 |
-| Cross-Model Stability | 跨模型表现稳定性 |
-| Hallucination Control | 对虚构事实及错误推断的控制 |
+| 想了解什么 | 在人物包里看哪里 |
+| --- | --- |
+| TA 当时怎么想，后来变了吗 | beliefs.json、belief_timeline.json |
+| 是喜欢、考虑过，还是已经作了选择 | preferences.json、decision_patterns.md |
+| 谁给过建议，TA 有没有采纳 | influence_network.json |
+| 你们共同经历了什么 | relationship_memory.md、social_network.json |
+| TA 平时怎么说、怎么回应 | language_patterns.json、interaction_patterns.md、emotional_patterns.md |
+| 依据是哪条消息 | source_index.json、examples_extended.jsonl |
 
-Ground Truth 测试集应与运行时参考语料隔离，避免模型直接读取测试答案。
+GPT、DeepSeek、Claude、Codex 和 Generic 共用同一份历史证据。加载方式见[运行指南](docs/runtime-guide.md)。只支持聊天的平台需要手动提供获准使用的检索片段。项目没有内置付费服务、向量检索或多媒体解析。
 
-真实回复只是某个历史场景中的一次实际表达，并不是该人物面对相似问题时唯一可能的正确回答。
+## 完整复现
 
+在干净的工程副本中继续执行。已有结果不会被覆盖。新人物包位于 examples/fictional-persona/workspace/persona-skill。
+
+```bash
+personadistill inspect --input examples/fictional-persona/source
+personadistill prepare --config examples/fictional-persona/config.yaml
+personadistill stats --input examples/fictional-persona/workspace
+personadistill build --config examples/fictional-persona/config.yaml --model examples/fictional-persona/model.json
+personadistill validate --skill examples/fictional-persona/workspace/persona-skill
+personadistill retrieve --skill examples/fictional-persona/workspace/persona-skill --query "建筑" --as-of 2024-05-01T00:00:00Z
+personadistill mock --skill examples/fictional-persona/workspace/persona-skill --query "一起去看鸟？"
+personadistill privacy-scan --path examples/fictional-persona/workspace/persona-skill
+personadistill package --skill examples/fictional-persona/workspace/persona-skill
+personadistill benchmark --config benchmark/benchmark.yaml
+python -m pytest -q
+```
+
+本地 91 项测试通过。虚构样例选入 18 条参考消息，验证了 36 个运行文件。A–E 五组 Mock 生成 30 份输出和 60 组盲评配对。人工评分、真实 LLM 评测和线上跨平台验证尚未运行。TraceMemo 的字段映射仅用虚构样本测试，真实导出兼容性待验证。
+
+[项目架构](docs/architecture.md) · [PersonaSpec 1.0](docs/personaspec.md) · [命令手册](docs/cli-reference.md) · [评测方法](docs/evaluation-methodology.md) · [已知限制](docs/limitations.md)
 
 ## 隐私与伦理
 
-PersonaDistill.skill 仅用于合法、经授权的人物风格建模、个人回忆及 AI 技术研究。
+只使用经过授权的资料。默认会遮盖部分联系方式，但姓名、故事和人物关系仍然可能被识别。软件无法证明授权真实性，也无法彻底匿名化个人经历。撤回只影响在本地登记的派生文件，已经传播的副本需要单独处理。详见[数据治理](docs/data-governance.md)。
 
-- 不使用未经授权的私人资料。
-- 不用于冒充真实人物、欺骗、骚扰或跟踪他人。
-- 不公开包含个人隐私的原始聊天语料。
-- 不将模型生成的内容视为真实人物的思想、感情或意愿。
-- 不将模拟过程中产生的虚构记忆混入真实历史档案。
-- 对生成的人物模拟保留明确的 AI 标识。
-- 优先采用本地数据处理与最小必要信息原则。
-- 尊重相关人员撤回授权及要求停止使用其资料的权利。
+人物 Skill 是历史表达的 AI 模拟，不能替本人表达现在的感情或意愿。请勿用于冒充、欺骗、骚扰或跟踪。提交问题或改进建议时请使用虚构样本。
 
-**AI 可以模拟历史表达，但无法复制一个人的意识，也无法替代真实的人际关系。**
+## 致谢与许可
 
-## Contributing
+感谢[前任.skill](https://github.com/therealXiaomanChu/ex-skill)对人物风格蒸馏的探索，感谢 [TraceMemo（迹忆）](https://github.com/Wxw-Gu/TraceMemo) 提供的微信历史聊天导出能力。第三方项目遵循各自的许可证。
 
-欢迎对 AI Agent、人物建模、RAG、Prompt Engineering 及模型评测感兴趣的开发者参与本项目。
-
-欢迎通过 Issues 或 Pull Requests 提交：
-
-- 功能建议
-- Prompt 优化
-- 跨模型适配方案
-- 数据结构优化
-- 检索算法优化
-- Bug Reports
-- 文档改进
-
-请勿在 Issues 或 Pull Requests 中提交真实人物的私人聊天记录。
-
-## Acknowledgements
-
-本项目受到以下开源项目的启发与帮助：
-
-| Project | Contribution |
-| :--- | :--- |
-| [前任.skill](https://github.com/therealXiaomanChu/ex-skill) | 人物风格蒸馏与 Agent Skill 的设计理念 |
-| [TraceMemo（迹忆）](https://github.com/Wxw-Gu/TraceMemo) | 微信历史聊天记录提取与结构化导出 |
-
-PersonaDistill.skill 尝试将人物蒸馏的理念进一步扩展到通用人物建模、历史观点提取、上下文记忆、跨模型适配及可重复的评测机制。
-
-感谢所有推动 AI Agent、LLM 与开源技术发展的开发者。
-
-## License
-
-This project is licensed under the MIT License.
-
-第三方项目遵循其各自的许可证。
-
----
-
-<div align="center">
-
-### PersonaDistill.skill
-
-**From conversations to personas.**
-
-**Beyond linguistic imitation.**
-
-从对话中提取表达，从时间中保存记忆。
+[MIT License](LICENSE) · [LeonYIN-git](https://github.com/LeonYIN-git)
 
 *我们无法让时间倒流，但可以认真保存那些曾经发生过的故事。*
-
-Made by [LeonYIN-git](https://github.com/LeonYIN-git)
-
-</div>

@@ -1,0 +1,9 @@
+skill: ../examples/fictional-persona/workspace/persona-skill
+test: ../examples/fictional-persona/workspace/test.jsonl
+cases: datasets/questions.json
+output: workspace/run
+seed: 42
+model: mock
+temperature: 0.7
+max_tokens: 128
+samples: 3

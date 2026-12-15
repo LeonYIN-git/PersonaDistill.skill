@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PersonaDistill · 本地资料、生成包和测试环境
+data/
+private/
+workspace/
+.personadistill/
+sessions/
+.env.*
+*.private.json
+*.private.jsonl
+*.zip
+*.sqlite*
+config.yaml
+!templates/config.yaml
+!examples/fictional-persona/config.yaml
+persona-skill/
+!templates/persona-skill/
+.venv/
+*.py[cod]
+.DS_Store

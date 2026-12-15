@@ -1,0 +1,24 @@
+{
+  "budget": 5000,
+  "interlocutor": "阿远",
+  "persona_id": "yu-synthetic",
+  "platform": "generic",
+  "scope": {
+    "core": [
+      {
+        "end": "2025-08-01T00:00:00Z",
+        "start": "2024-12-01T00:00:00Z"
+      }
+    ],
+    "end": "2026-01-01T00:00:00Z",
+    "exclude": [
+      {
+        "end": "2024-07-01T00:00:00Z",
+        "start": "2024-06-01T00:00:00Z"
+      }
+    ],
+    "start": "2023-01-01T00:00:00Z"
+  },
+  "target": "小屿",
+  "top_k": 6
+}

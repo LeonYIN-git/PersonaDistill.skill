@@ -1,0 +1,10 @@
+{
+  "anonymized": false,
+  "authorized": true,
+  "contact_masking": true,
+  "retention_days": 30,
+  "sources": [
+    "source_6fddb54d3d1933ed8bfd"
+  ],
+  "use": "local-simulation"
+}

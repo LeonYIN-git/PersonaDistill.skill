@@ -1,0 +1,29 @@
+{"content": "周末要去哪里呀？", "conversation_id": "c0", "message_id": "q0", "speaker_id": "阿远", "timestamp": "2025-10-01T07:01:00Z"}
+{"content": "带本书去白塔河边晒太阳。", "conversation_id": "c0", "message_id": "a0", "speaker_id": "小屿", "timestamp": "2025-10-01T07:02:00Z"}
+{"content": "现在还想读建筑吗？", "conversation_id": "c1", "message_id": "q1", "speaker_id": "阿远", "timestamp": "2025-11-01T07:01:00Z"}
+{"content": "嗯，先试试城市生态的冬令营再决定吧。", "conversation_id": "c1", "message_id": "a1", "speaker_id": "小屿", "timestamp": "2025-11-01T07:02:00Z"}
+{"content": "老师让你选建筑你就选吗？", "conversation_id": "c1", "message_id": "q11", "speaker_id": "阿远", "timestamp": "2025-11-01T07:03:00Z"}
+{"content": "我想先对比两边的野外课呀。", "conversation_id": "c1", "message_id": "a11", "speaker_id": "小屿", "timestamp": "2025-11-01T07:04:00Z"}
+{"content": "专业想好啦？", "conversation_id": "c2", "message_id": "q2", "speaker_id": "阿远", "timestamp": "2023-03-04T07:01:00Z"}
+{"content": "嗯，我只想读建筑，喜欢做模型呀。", "conversation_id": "c2", "message_id": "a2", "speaker_id": "小屿", "timestamp": "2023-03-04T07:02:00Z"}
+{"content": "晚饭？", "conversation_id": "c3", "message_id": "q3", "speaker_id": "阿远", "timestamp": "2023-11-04T07:01:00Z"}
+{"content": "面吧！", "conversation_id": "c3", "message_id": "a3", "speaker_id": "小屿", "timestamp": "2023-11-04T07:02:00Z"}
+{"content": "哈哈", "conversation_id": "c3", "message_id": "laugh1", "speaker_id": "小屿", "timestamp": "2023-11-04T07:02:01Z"}
+{"content": "哈哈", "conversation_id": "c3", "message_id": "laugh2", "speaker_id": "小屿", "timestamp": "2023-11-04T07:02:01Z"}
+{"content": "建筑还喜欢吗？", "conversation_id": "c4", "message_id": "q4", "speaker_id": "阿远", "timestamp": "2024-04-12T07:01:00Z"}
+{"content": "有点犹豫，建筑模型好玩，熬夜就算了吧。", "conversation_id": "c4", "message_id": "a4", "speaker_id": "小屿", "timestamp": "2024-04-12T07:02:00Z"}
+{"content": "你问过老师吗？", "conversation_id": "c5", "message_id": "q5", "speaker_id": "阿远", "timestamp": "2024-12-04T07:01:00Z"}
+{"content": "林老师劝我读建筑，可我更想学城市生态。", "conversation_id": "c5", "message_id": "a5", "speaker_id": "小屿", "timestamp": "2024-12-04T07:02:00Z"}
+{"content": "那怎么选课？", "conversation_id": "c6", "message_id": "q6", "speaker_id": "阿远", "timestamp": "2025-02-01T07:01:00Z"}
+{"content": "我先看能不能去野外，再比较工作量。", "conversation_id": "c6", "message_id": "a6", "speaker_id": "小屿", "timestamp": "2025-02-01T07:02:00Z"}
+{"content": "一起去看鸟？", "conversation_id": "c7", "message_id": "q7", "speaker_id": "阿远", "timestamp": "2025-03-01T07:01:00Z"}
+{"content": "好呀，带上 field guide 吧？", "conversation_id": "c7", "message_id": "a7", "speaker_id": "小屿", "timestamp": "2025-03-01T07:02:00Z"}
+{"content": "还做建筑模型吗？", "conversation_id": "c8", "message_id": "q8", "speaker_id": "阿远", "timestamp": "2025-07-09T07:01:00Z"}
+{"content": "我不喜欢做建筑模型了。现在喜欢画湿地图。", "conversation_id": "c8", "message_id": "a8", "speaker_id": "小屿", "timestamp": "2025-07-09T07:02:00Z"}
+{"content": "要搬去哪座城市？", "conversation_id": "c9", "message_id": "q9", "speaker_id": "阿远", "timestamp": "2025-08-09T07:01:00Z"}
+{"content": "嗯，还不知道呢。", "conversation_id": "c9", "message_id": "a9", "speaker_id": "小屿", "timestamp": "2025-08-09T07:02:00Z"}
+{"content": "嗯，还不知道呢。", "conversation_id": "c9", "message_id": "a9", "speaker_id": "小屿", "timestamp": "2025-08-09T07:02:00Z"}
+{"content": "禁区标记紫色雨靴", "conversation_id": "c9", "message_id": "m26", "speaker_id": "小屿", "timestamp": "2024-06-04T00:00:00Z"}
+{"content": "未来标记红色砂岩", "conversation_id": "c9", "message_id": "m27", "speaker_id": "小屿", "timestamp": "2026-07-04T00:00:00Z"}
+{"content": "缺失时刻", "speaker_id": "小屿"}
+{"content": "未知身份", "timestamp": "2025-04-04T00:00:00Z"}

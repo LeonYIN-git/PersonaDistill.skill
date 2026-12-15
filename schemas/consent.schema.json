@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "anonymized": {
+      "type": "boolean"
+    },
+    "authorized": {
+      "const": true
+    },
+    "contact_masking": {
+      "const": true
+    },
+    "retention_days": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "sources": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "use": {
+      "const": "local-simulation"
+    }
+  },
+  "required": [
+    "authorized",
+    "use",
+    "sources",
+    "retention_days",
+    "anonymized",
+    "contact_masking"
+  ],
+  "title": "PersonaSpec 1.0 / consent",
+  "type": "object"
+}

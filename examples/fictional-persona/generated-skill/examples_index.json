@@ -1,0 +1,60 @@
+[
+  {
+    "refs": [
+      "q2",
+      "a2"
+    ],
+    "segment_id": "seg_1"
+  },
+  {
+    "refs": [
+      "q3",
+      "a3",
+      "laugh1",
+      "laugh2"
+    ],
+    "segment_id": "seg_2"
+  },
+  {
+    "refs": [
+      "q4",
+      "a4"
+    ],
+    "segment_id": "seg_3"
+  },
+  {
+    "refs": [
+      "q5",
+      "a5"
+    ],
+    "segment_id": "seg_4"
+  },
+  {
+    "refs": [
+      "q6",
+      "a6"
+    ],
+    "segment_id": "seg_5"
+  },
+  {
+    "refs": [
+      "q7",
+      "a7"
+    ],
+    "segment_id": "seg_6"
+  },
+  {
+    "refs": [
+      "q8",
+      "a8"
+    ],
+    "segment_id": "seg_7"
+  },
+  {
+    "refs": [
+      "q9",
+      "a9"
+    ],
+    "segment_id": "seg_8"
+  }
+]

@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersonaSpec 1.0 / behavior",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "record_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 1
+      },
+      "timestamp": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "period": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "start",
+          "end"
+        ],
+        "additionalProperties": false
+      },
+      "evidence_type": {
+        "enum": [
+          "direct_statement",
+          "observed_interaction",
+          "user_supplied",
+          "inferred_pattern",
+          "simulation_feedback",
+          "unknown"
+        ]
+      },
+      "confidence": {
+        "enum": [
+          "high",
+          "medium",
+          "low",
+          "unknown"
+        ]
+      },
+      "conditions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 0
+      },
+      "conflicts": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 0
+      },
+      "limitations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 0
+      },
+      "statement": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "topics": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 0
+      },
+      "entities": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 0
+      },
+      "context": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "kind": {
+        "enum": [
+          "interaction",
+          "emotional"
+        ]
+      }
+    },
+    "required": [
+      "record_id",
+      "refs",
+      "timestamp",
+      "period",
+      "evidence_type",
+      "confidence",
+      "conditions",
+      "conflicts",
+      "limitations",
+      "statement",
+      "topics",
+      "entities",
+      "context",
+      "kind"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

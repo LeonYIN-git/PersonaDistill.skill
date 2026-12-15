@@ -1,0 +1,77 @@
+[
+  {
+    "change": "initial",
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2023-03-04T07:02:00Z",
+      "start": "2023-03-04T07:02:00Z"
+    },
+    "record_id": "t1",
+    "refs": [
+      "a2"
+    ],
+    "statement": "当时只想读建筑。",
+    "timestamp": "2023-03-04T07:02:00Z",
+    "topics": [
+      "建筑",
+      "专业"
+    ]
+  },
+  {
+    "change": "uncertain",
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2024-04-12T07:02:00Z",
+      "start": "2024-04-12T07:02:00Z"
+    },
+    "record_id": "t2",
+    "refs": [
+      "a4"
+    ],
+    "statement": "对读建筑有所犹豫。",
+    "timestamp": "2024-04-12T07:02:00Z",
+    "topics": [
+      "建筑",
+      "专业"
+    ]
+  },
+  {
+    "change": "revised",
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2024-12-04T07:02:00Z",
+      "start": "2024-12-04T07:02:00Z"
+    },
+    "record_id": "t3",
+    "refs": [
+      "a5"
+    ],
+    "statement": "比起建筑更想读城市生态。",
+    "timestamp": "2024-12-04T07:02:00Z",
+    "topics": [
+      "建筑",
+      "专业"
+    ]
+  }
+]

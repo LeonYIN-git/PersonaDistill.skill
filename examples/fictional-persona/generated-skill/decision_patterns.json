@@ -1,0 +1,31 @@
+[
+  {
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "factors": [
+      "野外机会",
+      "工作量"
+    ],
+    "frequency": "case",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2025-02-01T07:02:00Z",
+      "start": "2025-02-01T07:02:00Z"
+    },
+    "record_id": "d1",
+    "refs": [
+      "a6"
+    ],
+    "statement": "选课先看野外机会，再看工作量。",
+    "timestamp": "2025-02-01T07:02:00Z",
+    "topics": [
+      "选课",
+      "野外"
+    ]
+  }
+]

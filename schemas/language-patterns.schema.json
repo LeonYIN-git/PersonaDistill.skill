@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "interpretation": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "conditions": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          },
+          "conflicts": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          },
+          "context": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "entities": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          },
+          "evidence_type": {
+            "enum": [
+              "direct_statement",
+              "observed_interaction",
+              "user_supplied",
+              "inferred_pattern",
+              "simulation_feedback",
+              "unknown"
+            ]
+          },
+          "limitations": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          },
+          "period": {
+            "additionalProperties": false,
+            "properties": {
+              "end": {
+                "format": "date-time",
+                "type": "string"
+              },
+              "start": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "type": "object"
+          },
+          "record_id": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "refs": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "statement": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "timestamp": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "topics": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          }
+        },
+        "required": [
+          "record_id",
+          "refs",
+          "timestamp",
+          "period",
+          "evidence_type",
+          "confidence",
+          "conditions",
+          "conflicts",
+          "limitations",
+          "statement",
+          "topics",
+          "entities",
+          "context"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "statistics": {
+      "additionalProperties": false,
+      "properties": {
+        "chat_symbols": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "consecutive": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "final_particles": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "hours_utc": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "laugh_forms": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "laughter_ratio": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "lengths": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "mean_chars": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "median_chars": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "mixed_ratio": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "particles": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "punctuation": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "question_cue_ratio": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "question_ratio": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "recurring_fragments": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "short_ratio": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "speakers": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "target_count": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "total": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "unpunctuated_ratio": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "words": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "total",
+        "speakers",
+        "target_count",
+        "mean_chars",
+        "median_chars",
+        "lengths",
+        "short_ratio",
+        "question_ratio",
+        "punctuation",
+        "particles",
+        "words",
+        "hours_utc",
+        "consecutive",
+        "mixed_ratio",
+        "laughter_ratio"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "statistics",
+    "interpretation"
+  ],
+  "title": "PersonaSpec 1.0 / language-patterns",
+  "type": "object"
+}

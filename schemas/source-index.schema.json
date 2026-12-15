@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersonaSpec 1.0 / source-index",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "source_ref": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "source_file_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "required": [
+      "source_ref",
+      "source_file_id"
+    ],
+    "additionalProperties": false
+  }
+}

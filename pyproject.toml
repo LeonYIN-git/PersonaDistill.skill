@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personadistill"
+version = "1.1.0"
+description = "Offline evidence-based persona engineering"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "LeonYIN-git"}]
+dependencies = ["jsonschema>=4.20,<5","PyYAML>=6,<7","tzdata>=2024.1","referencing>=0.31,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10","ruff==0.17.7"]
+[project.scripts]
+personadistill = "personadistill.cli:main"
+[tool.setuptools]
+packages = ["personadistill", "personadistill.importers", "personadistill.processing", "personadistill.modeling","personadistill.validation","personadistill.runtime","personadistill.runtime.adapters","personadistill.privacy","personadistill.schemas","personadistill.templates","personadistill.benchmark","personadistill.benchmark_data"]
+package-dir = {"personadistill.schemas" = "schemas", "personadistill.templates" = "templates", "personadistill.benchmark_data" = "benchmark"}
+[tool.setuptools.package-data]
+"personadistill.schemas" = ["*.json"]
+"personadistill.templates" = ["*.yaml","*.json","persona-skill/*.txt","persona-skill/*.md"]
+"personadistill.benchmark_data" = ["rubric.json"]
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","UP"]
+[tool.ruff.lint.isort]
+known-first-party = ["personadistill"]

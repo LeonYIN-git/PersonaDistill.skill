@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "anonymize": {
+      "type": "boolean"
+    },
+    "authorized": {
+      "type": "boolean"
+    },
+    "gap_minutes": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "input": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "interlocutor": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mapping": {
+      "additionalProperties": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "max_burst": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_turns": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "missing": {
+      "enum": [
+        "quarantine",
+        "error"
+      ]
+    },
+    "persona_id": {
+      "pattern": "^[a-z][a-z0-9-]{0,54}$",
+      "type": "string"
+    },
+    "platform": {
+      "enum": [
+        "generic",
+        "gpt",
+        "deepseek",
+        "claude",
+        "codex"
+      ]
+    },
+    "ratios": {
+      "items": {
+        "maximum": 1,
+        "minimum": 0,
+        "type": "number"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "retention_days": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "core": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "end": {
+                "format": "date-time",
+                "type": "string"
+              },
+              "start": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "end": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "exclude": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "end": {
+                "format": "date-time",
+                "type": "string"
+              },
+              "start": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "start": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "exclude",
+        "core"
+      ],
+      "type": "object"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "target": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "timezone": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "workspace": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    }
+  },
+  "required": [
+    "persona_id",
+    "target",
+    "input",
+    "workspace",
+    "platform",
+    "authorized",
+    "timezone",
+    "scope",
+    "seed",
+    "ratios",
+    "gap_minutes",
+    "max_turns",
+    "max_burst",
+    "missing",
+    "anonymize",
+    "retention_days",
+    "mapping"
+  ],
+  "title": "PersonaSpec 1.0 / config",
+  "type": "object"
+}

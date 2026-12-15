@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersonaSpec 1.0 / meta",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.1.0"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "semantic_status": {
+      "enum": [
+        "evidence_insufficient",
+        "submitted_for_review"
+      ]
+    },
+    "semantic_review": {
+      "const": "unverified"
+    }
+  },
+  "required": [
+    "version",
+    "schema_version",
+    "semantic_status",
+    "semantic_review"
+  ],
+  "additionalProperties": false
+}

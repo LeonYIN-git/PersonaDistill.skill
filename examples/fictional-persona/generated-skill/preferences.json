@@ -1,0 +1,29 @@
+[
+  {
+    "conditions": [],
+    "confidence": "high",
+    "conflicts": [],
+    "domain": "兴趣",
+    "entities": [],
+    "evidence_type": "direct_statement",
+    "limitations": [
+      "仅该次对话可见"
+    ],
+    "period": {
+      "end": "2025-07-09T07:02:00Z",
+      "start": "2025-07-09T07:02:00Z"
+    },
+    "record_id": "p1",
+    "refs": [
+      "a8"
+    ],
+    "state": "like",
+    "statement": "不再喜欢做建筑模型，偏爱画湿地图。",
+    "timestamp": "2025-07-09T07:02:00Z",
+    "topics": [
+      "建筑",
+      "模型",
+      "湿地"
+    ]
+  }
+]

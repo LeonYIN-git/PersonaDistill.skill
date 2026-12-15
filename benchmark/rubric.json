@@ -1,0 +1,11 @@
+{
+  "linguistic_fidelity": "比较同一场景下的断句、连发、语气词、表情和中英文切换。",
+  "belief_accuracy": "当时的观点、条件、犹豫和例外是否保留？",
+  "preference_consistency": "是否分清考虑过、已经选择、长期偏好和别人的建议？",
+  "behavioral_fidelity": "遇到类似情境时，接话、拒绝或追问方式是否有依据？",
+  "memory_accuracy": "逐项核对共同经历、说话者和参与对象。",
+  "temporal_consistency": "有没有把后来的决定或关系带回过去？",
+  "contextual_coherence": "是否接住上一句，省略的主语和指代是否合理？",
+  "naturalness": "读起来像真实聊天吗？留意硬加口头禅、客服腔和机械分行。",
+  "hallucination_control": "逐条核查事实，肯定有依据的保留和不确定表达。"
+}

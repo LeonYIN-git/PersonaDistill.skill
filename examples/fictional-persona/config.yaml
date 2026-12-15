@@ -1,0 +1,15 @@
+persona_id: yu-synthetic
+target: 小屿
+input: source
+authorized: true
+anonymize: false
+platform: generic
+timezone: Asia/Shanghai
+scope:
+  start: '2023-01-01T00:00:00Z'
+  end: '2026-01-01T00:00:00Z'
+  core:
+    - {start: '2024-12-01T00:00:00Z', end: '2025-08-01T00:00:00Z'}
+  exclude:
+    - {start: '2024-06-01T00:00:00Z', end: '2024-07-01T00:00:00Z'}
+interlocutor: 阿远

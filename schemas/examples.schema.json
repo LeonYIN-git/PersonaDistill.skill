@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersonaSpec 1.0 / examples",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "segment_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "minItems": 1
+      }
+    },
+    "required": [
+      "segment_id",
+      "refs"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

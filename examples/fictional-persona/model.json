@@ -1,0 +1,386 @@
+{
+  "behavior": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "context": "地点不明",
+      "entities": [],
+      "evidence_type": "observed_interaction",
+      "kind": "interaction",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-08-09T07:02:00Z",
+        "start": "2025-08-09T07:02:00Z"
+      },
+      "record_id": "h1",
+      "refs": [
+        "a9"
+      ],
+      "statement": "搬家地点未定时直接说不知道。",
+      "timestamp": "2025-08-09T07:02:00Z",
+      "topics": [
+        "搬家"
+      ]
+    }
+  ],
+  "belief_timeline": [
+    {
+      "change": "initial",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2023-03-04T07:02:00Z",
+        "start": "2023-03-04T07:02:00Z"
+      },
+      "record_id": "t1",
+      "refs": [
+        "a2"
+      ],
+      "statement": "当时只想读建筑。",
+      "timestamp": "2023-03-04T07:02:00Z",
+      "topics": [
+        "建筑",
+        "专业"
+      ]
+    },
+    {
+      "change": "uncertain",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-04-12T07:02:00Z",
+        "start": "2024-04-12T07:02:00Z"
+      },
+      "record_id": "t2",
+      "refs": [
+        "a4"
+      ],
+      "statement": "对读建筑有所犹豫。",
+      "timestamp": "2024-04-12T07:02:00Z",
+      "topics": [
+        "建筑",
+        "专业"
+      ]
+    },
+    {
+      "change": "revised",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-12-04T07:02:00Z",
+        "start": "2024-12-04T07:02:00Z"
+      },
+      "record_id": "t3",
+      "refs": [
+        "a5"
+      ],
+      "statement": "比起建筑更想读城市生态。",
+      "timestamp": "2024-12-04T07:02:00Z",
+      "topics": [
+        "建筑",
+        "专业"
+      ]
+    }
+  ],
+  "beliefs": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [
+        "b3"
+      ],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2023-03-04T07:02:00Z",
+        "start": "2023-03-04T07:02:00Z"
+      },
+      "record_id": "b1",
+      "refs": [
+        "a2"
+      ],
+      "stance": "affirmed",
+      "statement": "当时只想读建筑。",
+      "timestamp": "2023-03-04T07:02:00Z",
+      "topics": [
+        "建筑",
+        "专业"
+      ]
+    },
+    {
+      "conditions": [
+        "担心熬夜"
+      ],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-04-12T07:02:00Z",
+        "start": "2024-04-12T07:02:00Z"
+      },
+      "record_id": "b2",
+      "refs": [
+        "a4"
+      ],
+      "stance": "hesitant",
+      "statement": "对读建筑有所犹豫。",
+      "timestamp": "2024-04-12T07:02:00Z",
+      "topics": [
+        "建筑",
+        "专业"
+      ]
+    },
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [
+        "b1"
+      ],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-12-04T07:02:00Z",
+        "start": "2024-12-04T07:02:00Z"
+      },
+      "record_id": "b3",
+      "refs": [
+        "a5"
+      ],
+      "stance": "affirmed",
+      "statement": "比起建筑更想读城市生态。",
+      "timestamp": "2024-12-04T07:02:00Z",
+      "topics": [
+        "建筑",
+        "城市生态",
+        "专业"
+      ]
+    }
+  ],
+  "decision_patterns": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "factors": [
+        "野外机会",
+        "工作量"
+      ],
+      "frequency": "case",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-02-01T07:02:00Z",
+        "start": "2025-02-01T07:02:00Z"
+      },
+      "record_id": "d1",
+      "refs": [
+        "a6"
+      ],
+      "statement": "选课先看野外机会，再看工作量。",
+      "timestamp": "2025-02-01T07:02:00Z",
+      "topics": [
+        "选课",
+        "野外"
+      ]
+    }
+  ],
+  "influence_network": [
+    {
+      "actor": "林老师",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "endorsed": null,
+      "entities": [
+        "林老师"
+      ],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-12-04T07:02:00Z",
+        "start": "2024-12-04T07:02:00Z"
+      },
+      "record_id": "i1",
+      "refs": [
+        "a5"
+      ],
+      "statement": "林老师建议读建筑，未见采纳。",
+      "timestamp": "2024-12-04T07:02:00Z",
+      "topics": [
+        "老师",
+        "建筑"
+      ]
+    }
+  ],
+  "linguistic": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "context": "回应邀请",
+      "entities": [],
+      "evidence_type": "observed_interaction",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-03-01T07:02:00Z",
+        "start": "2025-03-01T07:02:00Z"
+      },
+      "record_id": "l1",
+      "refs": [
+        "a7"
+      ],
+      "statement": "提议带图鉴时夹用英语和语气词。",
+      "timestamp": "2025-03-01T07:02:00Z",
+      "topics": [
+        "图鉴",
+        "看鸟"
+      ]
+    }
+  ],
+  "persona": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-07-09T07:02:00Z",
+        "start": "2025-07-09T07:02:00Z"
+      },
+      "record_id": "u1",
+      "refs": [
+        "a8"
+      ],
+      "statement": "提到绘制湿地图的兴趣。",
+      "timestamp": "2025-07-09T07:02:00Z",
+      "topics": [
+        "湿地"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "domain": "兴趣",
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-07-09T07:02:00Z",
+        "start": "2025-07-09T07:02:00Z"
+      },
+      "record_id": "p1",
+      "refs": [
+        "a8"
+      ],
+      "state": "like",
+      "statement": "不再喜欢做建筑模型，偏爱画湿地图。",
+      "timestamp": "2025-07-09T07:02:00Z",
+      "topics": [
+        "建筑",
+        "模型",
+        "湿地"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "actor": "阿远",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "observed_interaction",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2025-03-01T07:02:00Z",
+        "start": "2025-03-01T07:01:00Z"
+      },
+      "record_id": "r1",
+      "refs": [
+        "q7",
+        "a7"
+      ],
+      "statement": "接受阿远的观鸟邀约。",
+      "timestamp": "2025-03-01T07:02:00Z",
+      "topics": [
+        "看鸟"
+      ]
+    }
+  ],
+  "social_network": [
+    {
+      "actor": "林老师",
+      "conditions": [],
+      "confidence": "high",
+      "conflicts": [],
+      "entities": [],
+      "evidence_type": "direct_statement",
+      "limitations": [
+        "仅该次对话可见"
+      ],
+      "period": {
+        "end": "2024-12-04T07:02:00Z",
+        "start": "2024-12-04T07:02:00Z"
+      },
+      "record_id": "s1",
+      "refs": [
+        "a5"
+      ],
+      "relation": "老师",
+      "statement": "提到林老师的升学建议。",
+      "timestamp": "2024-12-04T07:02:00Z",
+      "topics": [
+        "老师"
+      ]
+    }
+  ]
+}

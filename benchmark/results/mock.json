@@ -1,0 +1,7 @@
+{
+  "provider": "mock",
+  "real_llm": "Not Run",
+  "samples": 30,
+  "pairs": 60,
+  "ratings": "pending"
+}

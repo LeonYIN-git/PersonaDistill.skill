@@ -1,0 +1,58 @@
+{
+  "files": {
+    "README.md": "e09fcfacec8737a2256302f509127bcad41fca5bee48555b190f65b355497cf0",
+    "SKILL.md": "d8d9d01c840e6f66efc1dc2f042c630a35c71b6379b03aa190bb8dbf1f46245d",
+    "adapters/claude.txt": "610b9b5e5cba5fd19a85b36fef0f81d6ef6fe0ead8944872201d7abc64966b72",
+    "adapters/codex.txt": "dab208b4c12a2cc43979b7cc56aa325dd28dc9d24c4a443acd6d9ad414e827ac",
+    "adapters/deepseek.txt": "6b185e57eb6b6bef9f7794ea4be7959c90e5fa3013fecaf9904f625c6cfbd229",
+    "adapters/generic.txt": "a705f7fa295ce634bc3226647d9f90e48d8b37e08b7c23fcd505a540fbfccbaf",
+    "adapters/gpt.txt": "ebc28fde21d1b6dba4957483bdcfcf449c0bd84f53368431a787955d7f77131d",
+    "belief_timeline.json": "71f7239366b0e6aea224cc19f7082165e366ce0392158343572a4a0534d18f85",
+    "beliefs.json": "a9c4cc7d6cc9a5f89db1557cad69804ff0b074a56a29cb702545e3c3643ebfb9",
+    "config.json": "d3013855288fe58c2878fe4cbd6ac38f0bd4c3767e000b10c089c26d6f636fbc",
+    "consent.json": "ededa6fa239e381c89af7961c3aea7345753f80e2619a54e60e775e04cf72968",
+    "corrections.md": "0c74a1fbe645fc053c5be020c78877596a68129870f2f15f21df69f1da0bfd89",
+    "data_manifest.json": "95845a8db54537b921be2d49650963f80cc89c6949f572faa4fb5ab7c48d8533",
+    "data_selection_report.md": "a046583e11942a9db5b4b8e5989c3bebc1a07cc2001a4be2773f83040ee109ac",
+    "decision_patterns.json": "95db6b363f7fbd8be27abd5f0cbad833f7617060446a3f71b676ec0b0ce1493d",
+    "decision_patterns.md": "280ec0108644eaabab200ed5833d905bc9943c76129a30dfb496502da74b3a1c",
+    "emotional_patterns.md": "7ae81b6f632f4492d43eaa6038756d815aa047d2a9b9604ede99f0cba72c5f69",
+    "evaluation.md": "0a4b277565d83aa0aecc4fed911bf5184a10bca1f0b515d616ca83a3b197ec1a",
+    "examples.jsonl": "7105c5c2ead6296ee6f954bf0bdb3a2a043a3d3c186f56798e044da39de5870a",
+    "examples_extended.jsonl": "2938251bcd8121c699d0b848631de08eef1c61759655dc131e7344617885328b",
+    "examples_index.json": "2a6f8717d347de49747237a642940f1fd043ba68948adccfb3aa0f34b648df68",
+    "influence_network.json": "00abc09d58b92aa48325e6dfcc783ff1d967b6c159f6bbc2a917af47f2613a5a",
+    "interaction_patterns.md": "3c1ba21bae268d0fad5734fe27e866b44fda3091871c67f3a096991b1479f0b4",
+    "language_patterns.json": "821e12e4fdfada42e64b1ac875d4b82ad4dd2eb474455cc59827d45b52765fab",
+    "meta.json": "8c52a3c1b408bbe9e546aad5a608d6b66196ddfd62f64c787c816ce4fb5bdf25",
+    "model.json": "9e7036bdb9bfcefe84211df114ca70fd5c9f9604a9614b849a96eff1f11d4426",
+    "persona.md": "9f9ed45616121b13ba189399b84e673428dc59bfbbaf3594bbb4aab377c81744",
+    "preferences.json": "afdbc97aee8a4f9e7c2e68a6611e0cc8e1d332b1a178a1e3d793a6e19ee78e51",
+    "relationship_memory.md": "7c3f55e7de18b9cd06ef7c01467138c547b4ab552df7016e88c170026efea0b0",
+    "retrieval.py": "3c4c22ced27a9c48fb5d6d06a814b10631ec5147fe575be56666a3d132493d2a",
+    "session_memory.json": "b701caf8a690d227e849ef92bb637959231dbb8d32cee70a8aaad95e7c06be2d",
+    "social_network.json": "ca7a1e468acbc25f590adaf7cbd03ec87b6626f114409deff63dfd6ebe8055fe",
+    "source_index.json": "85dcd8503465b3ff7244804c05ddb6a86f50847141062fb7a1e955bd557d1725",
+    "style_controller.py": "d37a803697b12b23b3ca5831c276aa9aea32245cfe813a1e6815847814a3cb2b",
+    "system_prompt.txt": "fdfe0b5639c18da29737ed084908d5c368f56e9b1a1591114e4f45bfbae3232f"
+  },
+  "persona_id": "yu-synthetic",
+  "schema_version": "1.0",
+  "scope": {
+    "core": [
+      {
+        "end": "2025-08-01T00:00:00Z",
+        "start": "2024-12-01T00:00:00Z"
+      }
+    ],
+    "end": "2026-01-01T00:00:00Z",
+    "exclude": [
+      {
+        "end": "2024-07-01T00:00:00Z",
+        "start": "2024-06-01T00:00:00Z"
+      }
+    ],
+    "start": "2023-01-01T00:00:00Z"
+  },
+  "version": "1.1.0"
+}
