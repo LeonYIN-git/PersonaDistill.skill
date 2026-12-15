@@ -1,5 +1,10 @@
 # PersonaDistill.skill
 
+![License](https://img.shields.io/badge/License-MIT-blue)
+![Language](https://img.shields.io/badge/Language-中文%20%7C%20English-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Framework](https://img.shields.io/badge/Framework-Agent%20Skill-purple)
+
 **Distill the patterns. Preserve the memories.**  
 *Beyond linguistic imitation.*
 

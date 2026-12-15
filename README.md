@@ -1,5 +1,10 @@
 # PersonaDistill.skill · 人物蒸馏
 
+![License](https://img.shields.io/badge/License-MIT-blue)
+![Language](https://img.shields.io/badge/Language-中文%20%7C%20English-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Framework](https://img.shields.io/badge/Framework-Agent%20Skill-purple)
+
 > 人会走远，时间会流逝，但那些曾经发生过的对话，或许可以用另一种方式被保存。
 
 **有些人无法留在身边，但记忆可以。**
