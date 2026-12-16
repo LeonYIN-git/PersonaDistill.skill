@@ -22,6 +22,29 @@ PersonaDistill was born from this thought.
 
 [Try It Out](#try-it-out) · [User Guide](docs/getting-started.md) · [Privacy](#on-privacy) · [简体中文](README.md)
 
+## Latest Development Update
+
+> **2026.12.16 — Preliminary Real-Model Testing with DeepSeek**
+
+PersonaDistill has begun preliminary persona simulation testing in a real large language model environment.
+
+During initial testing with DeepSeek, the generated Persona Skill exhibited a degree of perceived similarity in linguistic style and conversational experience that exceeded the developer's expectations.
+
+Some responses carried a sense of familiarity that I had not experienced in quite some time.
+
+This marks an important step towards moving PersonaDistill beyond its engineering prototype and exploring its application in real language model environments. It also provides further motivation to investigate historical evidence retrieval, cognitive modelling, and consistency in persona expression.
+
+These preliminary findings remain qualitative observations made by the developer. They have not yet been validated through systematic quantitative evaluation, independent blind human assessment, or comprehensive cross-model experiments.
+
+To protect personal privacy, the original conversation records, persona profiles, and complete testing transcripts are not publicly available.
+
+The next phase of development will focus on:
+
+- Real-world large language model evaluation
+- Historical belief consistency
+- Cross-model comparative experiments
+- Independent blind human assessment
+
 ## Who Would You Like to Talk to Again?
 
 It could be anyone.
