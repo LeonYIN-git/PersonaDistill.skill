@@ -1,21 +1,24 @@
 # PersonaDistill.skill · Persona Distillation
 
-> *"So, are you still applying for Fine Art?"*
+> "So, do you still feel the same way?"
 
-**Eight months and counting, 37,000 messages, and countless beautiful memories.**
+**Over eight months, 37,000 messages, and countless beautiful memories.**
 
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Language](https://img.shields.io/badge/Language-中文%20%7C%20English-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 ![Framework](https://img.shields.io/badge/Framework-Agent%20Skill-purple)
+![Version](https://img.shields.io/badge/Version-1.1.0-blue)
 
-When I came across this message again, I found myself lingering on one particular word: *still*.
+While revisiting old conversations, I noticed something rather interesting.
 
-The last time I asked her, she said she wanted to study Fine Art.
+There were certain questions I had asked the same person more than once.
 
-We talked about many things afterwards. Where to study, what her parents thought, and whether pursuing a subject she loved would eventually lead to a good career.
+Questions about interests, the future, and decisions that had yet to be made. When the same topics came up again some time later, the answers were not necessarily the same.
 
-Some time later, I asked her the same question again.
+What if, one day, I entrusted these conversations to AI? Could it understand the connections between those answers, rather than merely imitate the way someone speaks?
+
+PersonaDistill was born from this thought.
 
 [Try It Out](#try-it-out) · [User Guide](docs/getting-started.md) · [Privacy](#on-privacy) · [简体中文](README.md)
 
@@ -25,112 +28,191 @@ It could be anyone.
 
 - Someone you once loved.
 - A friend you haven't spoken to in years.
-- Someone who was part of your journey growing up.
+- Someone who accompanied you through part of your life.
 - A version of yourself from another time.
 - A fictional character.
 
-**PersonaDistill.skill** transforms conversation histories that you are authorised to use into an interactive AI Persona Skill.
+**PersonaDistill.skill** is an open-source AI persona distillation framework that transforms authorised historical conversation records into interactive Persona Agent Skills.
 
-It draws upon the way someone used to speak to you, the experiences you shared, and the different answers they gave at different moments in time.
+It draws upon the way someone once spoke to you, their linguistic habits, the experiences you shared, and the different answers they gave at different moments in time.
 
 You can continue the conversation, or pause at any moment and ask:
 
-*"What did they actually say about this back then?"*
+> "What did they actually say about this back then?"
 
-## Back When We Talked About University Applications
+## Beyond Linguistic Imitation
 
-The following excerpts are English translations of authentic WeChat messages selected from an organised historical conversation archive.
+A person cannot be defined by a handful of catchphrases, personality labels, or fixed beliefs.
 
-The two participants are referred to as **Me** and **Them**. University names, cities, and certain private details have been omitted.
+Our thoughts evolve over time. We make different choices under different circumstances, and we may hold interests and preferences that appear contradictory.
 
-### Talking About What to Study
+If AI merely learns how someone speaks without understanding the historical context behind their expressions, what it reconstructs may be little more than the surface of their language.
 
-> **Me** — What subject?
+PersonaDistill seeks to go beyond linguistic imitation by exploring evidence-based modelling of historical human expressions.
+
+## Revisiting an Old Conversation
+
+*The following conversation is entirely fictional. It illustrates the design philosophy of PersonaDistill and does not represent any real individual or authentic private messages.*
+
+### Talking About the Future
+
+> **Me** — What do you want to study in the future?
 >
-> **Them** — Fine Art (probably the least employable one lol
-
-In a single sentence, she mentioned her preferred subject while casually joking about the very thing that worried her.
-
-When the topic came up again, I asked a more specific question.
-
-> **Me** — Are you applying for Fine Art?
+> **Them** — Architecture, probably
 >
-> **Them** — Yeah<br>
-> **Them** — But actually<br>
-> **Them** — I might change my major
+> **Them** — I've always found design interesting
 
-She explained that neither of her parents worked in the art world. Without connections in the industry, it would be difficult to start a career directly through artistic creation.
+Some time later, the same topic comes up again.
 
-When we talked about what she wanted to do professionally, her messages arrived one after another.
-
-> **Them** — What I really want to do is<br>
-> **Them** — Work at an auction house<br>
-> **Them** — Or art investment analysis
-
-There was another sentence in that very same conversation.
-
-> **Them** — I originally wanted to study finance
-
-### Talking About Where to Study
-
-On another occasion, she mentioned a different university.
-
-Her parents thought it offered better value for money, while she had noticed that the city was home to quite a few auction houses.
-
-> **Me** — So are you still applying for Fine Art?
+> **Me** — Are you still planning to study architecture?
 >
-> **Them** — I guess so<br>
-> **Them** — Art History at most<br>
-> **Them** — I don't want to study business
+> **Them** — Probably
+>
+> **Them** — But I've also been looking into urban planning recently
+>
+> **Them** — I haven't completely decided yet
 
-When it came to future employment, she was rather straightforward.
+Later, they express some thoughts about their future career.
 
-> **Them** — I'm more career-oriented<br>
-> **Them** — Depends on where the return on investment is higher
-
-Later, she sent another message.
-
-> **Them** — Can I really get into a programme I love and find a good job afterwards?
+> **Them** — I still want to do something I enjoy
+>
+> **Them** — But I have to think about getting a job afterwards too
 
 ### What If I Asked Again Today?
 
-> Have you ever considered working in finance?
+> Have you considered any other directions?
 
-This is one of the questions I designed for the Persona Skill.
+If the model were given nothing more than the statement *"They like architecture,"* it might generate a negative answer on their behalf.
 
-If the model were given nothing more than the statement *"She likes art,"* it could easily generate a negative answer on her behalf.
+However, the historical conversations reveal something more nuanced than a simple persona label.
 
-What I want instead is for the model to retrieve both of these historical statements:
+Someone can enjoy architecture while also being interested in urban planning. They can aspire to pursue a passion while remaining concerned about their future employment prospects.
 
-> "I originally wanted to study finance."
+These thoughts are not necessarily contradictory.
 
-And:
+I want a Persona Skill to retrieve relevant historical expressions and distinguish the time and context in which they appeared, rather than make assumptions based on a handful of static labels.
 
-> "I don't want to study business."
+As for what decision they eventually made, if the historical records provide no answer, the model should not invent one.
 
-The former describes a direction she had previously considered. The latter reflects her preference during a particular conversation about university applications.
+This is why PersonaDistill introduces cognitive modelling and historical evidence retrieval.
 
-**She could be interested in art investment analysis while still wanting to study Art History at university.**
+**The same person, at different moments in time, may have different answers.**
 
-I also want the model to distinguish whose opinions were whose.
+## Core Capabilities
 
-It was her parents who believed that the university offered better value for money. She herself mentioned auction houses and cared about her future employment prospects.
+### 01 · Linguistic Style Distillation
 
-As for where she eventually went, or what she ultimately chose to study, these conversations provide no definitive answer.
+Analyse linguistic characteristics within historical conversation records, including:
 
-This is why I introduced **Cognitive Modelling** into PersonaDistill.
+- Vocabulary and frequently used expressions
+- Tone and punctuation
+- Message length and sentence structure
+- Conversational rhythm
+- Context-dependent communication patterns
 
-I want the model to remember who said each sentence, what question it was responding to, and what considerations existed at that particular moment.
+The objective is not simply to remember what someone said, but to understand how they typically expressed themselves.
 
-Even when switching to a different language model, it should be able to return to the same historical conversation and retrieve her own words.
+### 02 · Cognitive Modelling
 
-*This is a manually curated case study. The available samples contain approximate historical periods rather than individual message timestamps. The final question illustrates a design objective; date-specific retrieval and cross-model evaluation have not yet been conducted using these conversations.*
+Organise historically expressed beliefs, interests, preferences, decisions, and considerations into structured persona profiles.
+
+Distinguish between:
+
+- Explicitly expressed beliefs
+- Context-dependent attitudes
+- Previously considered alternatives
+- Changes in preferences over time
+- Inferences lacking sufficient supporting evidence
+
+Cognitive modelling refers to the modelling of documented historical expressions, not the reconstruction of a person's actual thoughts or consciousness.
+
+### 03 · Temporal Anchoring
+
+Associate historical beliefs and expressions with their corresponding temporal context.
+
+Support evidence retrieval within a specified historical time boundary, helping prevent information from later periods from being incorrectly introduced into earlier conversations.
+
+People change, and their past expressions belong to particular moments in time.
+
+### 04 · Evidence-Based Retrieval
+
+When a conversation involves specific historical beliefs, preferences, or shared experiences, the system can retrieve relevant historical records to provide supporting evidence.
+
+When sufficient evidence is unavailable, uncertainty should be preserved rather than replaced with fabricated memories.
+
+### 05 · Cross-Model Adaptation
+
+Reduce the dependence of Persona Skills on any particular large language model through structured persona profiles and model-specific adapters.
+
+The project provides adaptation formats for:
+
+- GPT
+- DeepSeek
+- Claude
+- Codex
+- Generic language models
+
+The objective is to make it possible to return to the same historical conversation and retrieve the same evidence, even when using a different language model.
+
+Actual cross-model consistency remains subject to further experimental evaluation.
+
+## Engineering Architecture
+
+PersonaDistill V1.1.0 adopts a modular software architecture that separates data processing, persona modelling, runtime retrieval, privacy management, and evaluation.
+
+```text
+PersonaDistill.skill/
+├── PROMPT.md
+├── SKILL.md
+├── personadistill/
+│   ├── importers/
+│   ├── processing/
+│   ├── modeling/
+│   ├── runtime/
+│   ├── validation/
+│   ├── privacy/
+│   └── benchmark/
+├── schemas/
+├── references/
+├── templates/
+├── benchmark/
+├── tests/
+├── examples/
+├── docs/
+├── pyproject.toml
+├── IMPLEMENTATION_REPORT.md
+├── CHANGELOG.md
+└── LICENSE
+```
+
+### System Workflow
+
+```mermaid
+flowchart TD
+    A[Authorised Historical Conversations] --> B[Data Cleaning and Normalisation]
+    B --> C[Historical Conversation Analysis]
+    C --> D[Linguistic Style Distillation]
+    C --> E[Cognitive Modelling]
+    C --> F[Temporal and Historical Evidence]
+    D --> G[PersonaSpec Profile]
+    E --> G
+    F --> G
+    G --> H[Persona Skill]
+    H --> I[Historical Evidence Retrieval]
+    H --> J[Cross-Model Adaptation]
+    I --> K[Persona Conversation]
+    J --> K
+```
+
+By combining structured persona profiles, standalone retrieval scripts, and model-specific adapters, the project establishes a foundation for the reuse, maintenance, and portability of Persona Skills.
+
+Semantic interpretation is performed by a capable AI agent or a human reviewer, while the Python framework handles data processing, structured output, retrieval, validation, and other deterministic operations.
 
 ## Try It Out
 
 You can start with the [fictional persona example](examples/fictional-persona/README.md) included in this repository.
 
-It contains no authentic private conversation records and requires no API key.
+The example contains no authentic private conversation records. Its historical retrieval demonstration requires no API key.
 
 ```bash
 python3 examples/fictional-persona/generated-skill/retrieval.py "你以后还是想学建筑吗" --as-of 2024-05-01T00:00:00Z
@@ -138,25 +220,62 @@ python3 examples/fictional-persona/generated-skill/retrieval.py "你以后还是
 
 The example query means:
 
-*"Do you still want to study architecture in the future?"*
+> "Do you still want to study architecture in the future?"
 
-This command retrieves historical statements and their corresponding evidence within the specified time boundary.
+This command demonstrates how relevant historical expressions and their supporting evidence can be retrieved within a specified temporal boundary.
 
-Before using your own materials, please ensure that you are authorised to use the conversation records, and refer to the [User Guide](docs/getting-started.md) to prepare your files.
+Before using your own conversation records, please ensure that you have appropriate authorisation and refer to the [User Guide](docs/getting-started.md) to prepare your materials.
+
+### Technical Documentation
+
+- [System Architecture](docs/architecture.md)
+- [PersonaSpec Specification](docs/personaspec.md)
+- [CLI Reference](docs/cli-reference.md)
+- [Evaluation Methodology](docs/evaluation-methodology.md)
+- [Benchmark Results](docs/benchmark-results.md)
+- [Implementation Report](IMPLEMENTATION_REPORT.md)
+- [Known Limitations](docs/limitations.md)
 
 ## On Privacy
 
-Only use materials for which you have appropriate authorisation.
+**Memories deserve to be preserved. Privacy deserves to be respected.**
 
-Before publishing or sharing any generated materials, carefully review names, nicknames, educational institutions, cities, contact information, and shared personal experiences.
+PersonaDistill should only be used with appropriately authorised historical materials.
 
-A Persona Skill models historical expressions. It does not represent someone's present thoughts, feelings, or intentions.
+Before publishing or sharing a generated persona profile, carefully review names, nicknames, contact information, shared experiences, and any other details that could potentially identify a real individual.
+
+The technical demonstrations included in the current repository use fictional personas and fictional conversation data, rather than the authentic private messages associated with the project's original inspiration.
+
+A Persona Skill models limited historical expressions. It does not represent someone's present thoughts, feelings, or intentions.
 
 Do not use this project for impersonation, deception, harassment, or stalking.
 
+Anonymisation cannot guarantee the complete elimination of re-identification risks. Users remain responsible for the collection, processing, storage, and disclosure of personal data.
+
+## Current Development Status
+
+PersonaDistill remains an early-stage, experimental open-source project.
+
+The project has established foundational workflows for data processing, persona profile generation, historical evidence retrieval, automated testing, and evaluation.
+
+Evaluation using real large language models, human blind assessments, and large-scale conversation datasets remains an important direction for future research.
+
+### Research Questions
+
+The project aims to investigate:
+
+- Can historical evidence retrieval reduce factual hallucinations in persona simulations?
+- Can cognitive modelling improve the consistency of historically expressed beliefs?
+- Can temporal anchoring reduce the incorrect mixing of information from different historical periods?
+- Can a structured persona profile be transferred effectively across different language models?
+
+Developers and researchers interested in AI persona modelling, digital memory, Agent Skills, and related technologies are welcome to participate in discussions and contribute to the project.
+
 ## Acknowledgements & Licence
 
-Thanks to [前任.skill](https://github.com/therealXiaomanChu/ex-skill) for its exploration of persona style distillation, and to [TraceMemo（迹忆）](https://github.com/Wxw-Gu/TraceMemo) for providing the ability to export historical WeChat conversations.
+Thanks to [前任.skill](https://github.com/therealXiaomanChu/ex-skill) for its exploration of persona style distillation and for providing early inspiration for this project.
+
+Thanks also to [TraceMemo（迹忆）](https://github.com/Wxw-Gu/TraceMemo) for its contributions to historical WeChat conversation export.
 
 Third-party projects remain subject to their respective licences.
 
